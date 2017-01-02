@@ -1,0 +1,2 @@
+Welcome to the Lakeside wiki!
+Ihr müsst die Mods runterladen und dann die @ Ordner einfach in das Arma Hauptverzeichnis ziehen.Dann im Launcher hinzufügen. Als letztes starten wir @Lakeside @Task Force Radio @Cba3 @A3L
